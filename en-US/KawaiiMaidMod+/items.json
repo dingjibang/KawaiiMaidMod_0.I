@@ -1,0 +1,458 @@
+[
+  {
+    "id": "kawaii_tights_black_2",
+    "copy-from": "kawaii_tights_black",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "Summer Tights (Black)",
+      "str_pl": "Summer Tights (Black)"
+    },
+    "description": "Tights that stay cool even in summer.",
+    "color": "dark_gray",
+    "armor": [
+      {
+        "encumbrance": 0,
+        "coverage": 100,
+        "covers": [
+          "foot_l",
+          "foot_r",
+          "leg_r",
+          "leg_l"
+        ]
+      }
+    ],
+    "weight": "100 g",
+    "volume": "250 ml",
+    "price": "1500 USD",
+    "warmth": 0
+  },
+  {
+    "id": "kawaii_tights_white_2",
+    "copy-from": "kawaii_tights_black_2",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "Summer Tights (White)",
+      "str_pl": "Summer Tights (White)"
+    },
+    "color": "white"
+  },
+  {
+    "id": "kawaii_boots_lss",
+    "copy-from": "kawaii_boots_hi",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "Boots<color_light_red>+</color>",
+      "str_pl": "Boots<color_light_red>+</color>"
+    },
+    "description": "Very sturdy boots.",
+    "color": "dark_gray"
+  },
+  {
+    "id": "kawaii_dress_shoes_lss",
+    "copy-from": "kawaii_shoes_hi",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "Dress Shoes<color_light_red>+</color>",
+      "str_pl": "Dress Shoes<color_light_red>+</color>"
+    },
+    "description": "Very sturdy dress shoes.",
+    "color": "dark_gray"
+  },
+  {
+    "id": "kawaii_gloves_lss",
+    "copy-from": "gloves_lsurvivor",
+    "looks_like": "gloves_white",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "category": "clothing",
+    "name": {
+      "str": "Maid Gloves<color_light_red>+</color>",
+      "str_pl": "Maid Gloves<color_light_red>+</color>"
+    },
+    "description": "Very sturdy maid gloves.",
+    "color": "white"
+  },
+  {
+    "id": "kawaii_gloves_xl_light",
+    "copy-from": "kawaii_gloves_light",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "XL Maid Gloves",
+      "str_pl": "XL Maid Gloves"
+    },
+    "color": "white",
+    "extend": {
+      "flags": [
+        "OVERSIZE",
+        "ALLOWS_NATURAL_ATTACKS"
+      ]
+    }
+  },
+  {
+    "id": "kawaii_gloves_xl_lss",
+    "copy-from": "kawaii_gloves_lss",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "XL Maid Gloves<color_light_red>+</color>",
+      "str_pl": "XL Maid Gloves<color_light_red>+</color>"
+    },
+    "color": "white",
+    "extend": {
+      "flags": [
+        "OVERSIZE",
+        "ALLOWS_NATURAL_ATTACKS"
+      ]
+    }
+  },
+  {
+    "id": "kawaii_maid_hat_lss_v2",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "category": "clothing",
+    "name": {
+      "str": "White Brim<color_light_red>+</color>",
+      "str_pl": "White Brim<color_light_red>+</color>"
+    },
+    "description": "A white headpiece with frills.",
+    "weight": "15 g",
+    "volume": "1 ml",
+    "price": "55000 USD",
+    "material": [
+      "cotton"
+    ],
+    "symbol": "[",
+    "color": "white",
+    "armor": [
+      {
+        "encumbrance": [
+          5,
+          5
+        ],
+        "coverage": 100,
+        "covers": [
+          "head"
+        ]
+      }
+    ],
+    "warmth": 20,
+    "material_thickness": 5,
+    "flags": [
+      "VARSIZE",
+      "WATERPROOF",
+      "RAINPROOF",
+      "STURDY"
+    ]
+  },
+  {
+    "id": "kawaii_maid_dress_lss_v2",
+    "copy-from": "lsurvivor_suit",
+    "looks_like": "kawaii_maid_dress",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "category": "clothing",
+    "name": {
+      "str": "Maid Dress<color_light_red>+</color>",
+      "str_pl": "Maid Dress<color_light_red>+</color>"
+    },
+    "description": "A white frilled apron and a black maid dress.",
+    "material": [
+      "cotton"
+    ],
+    "color": "dark_gray",
+    "weight": "4400 g",
+    "volume": "9500 ml",
+    "price": "150000 USD",
+    "price_postapoc": "10000 USD",
+    "warmth": 5,
+    "passive_effects": [
+      {
+        "has": "WORN",
+        "condition": "ALWAYS",
+        "values": [
+          {
+            "value": "CLIMATE_CONTROL_HEAT",
+            "add": 50
+          },
+          {
+            "value": "CLIMATE_CONTROL_CHILL",
+            "add": 50
+          }
+        ]
+      }
+    ],
+    "flags": [
+      "VARSIZE",
+      "WATERPROOF",
+      "POCKETS",
+      "RAINPROOF",
+      "STURDY"
+    ]
+  },
+  {
+    "id": "kawaii_maid_dress_lss_v2_long",
+    "copy-from": "kawaii_maid_dress_lss_v2",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "Maid Dress (Long)<color_light_red>+</color>",
+      "str_pl": "Maid Dress (Long)<color_light_red>+</color>"
+    }
+  },
+  {
+    "id": "kawaii_maid_dress_c",
+    "copy-from": "kawaii_maid_dress",
+    "repairs_like": "kawaii_maid_dress",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "<color_red>Eternal</color> Maid Dress",
+      "str_pl": "<color_red>Eternal</color> Maid Dress"
+    },
+    "description": "A white frilled apron and a black maid dress. You can feel some kind of <color_red>terrifying power</color> from it. It might be best not to put it on carelessly.",
+    "longest_side": "30 cm",
+    "price": "0 USD",
+    "price_postapoc": "0 USD",
+    "warmth": 0,
+    "armor": [
+      {
+        "covers": [
+          "torso"
+        ],
+        "coverage": 100,
+        "encumbrance": [
+          0,
+          0
+        ],
+        "rigid_layer_only": true
+      },
+      {
+        "covers": [
+          "leg_l",
+          "leg_r"
+        ],
+        "coverage": 95,
+        "encumbrance": [
+          0,
+          0
+        ],
+        "rigid_layer_only": true
+      },
+      {
+        "covers": [
+          "arm_l",
+          "arm_r"
+        ],
+        "coverage": 95,
+        "encumbrance": [
+          0,
+          0
+        ],
+        "rigid_layer_only": true
+      }
+    ],
+    "use_action": {
+      "type": "transform",
+      "msg": "<color_red>永遠</color>のメイド服がロングスカートになりました。",
+      "target": "kawaii_maid_dress_c_long",
+      "menu_text": "？？？"
+    },
+    "passive_effects": [
+      {
+        "has": "WORN",
+        "condition": "ALWAYS",
+        "values": [
+          {
+            "value": "STRENGTH",
+            "add": -3
+          },
+          {
+            "value": "DEXTERITY",
+            "add": 3
+          },
+          {
+            "value": "BONUS_DODGE",
+            "add": 2
+          },
+          {
+            "value": "CLIMATE_CONTROL_HEAT",
+            "add": 300
+          },
+          {
+            "value": "CLIMATE_CONTROL_CHILL",
+            "add": 300
+          }
+        ],
+        "mutations": [
+          "eternal_maid"
+        ]
+      }
+    ],
+    "flags": [
+      "HARD",
+      "VARSIZE",
+      "WATERPROOF",
+      "RAINPROOF",
+      "STURDY",
+      "ELECTRIC_IMMUNE",
+      "RAD_PROOF",
+      "FIT",
+      "ALLOWS_TAIL",
+      "ALLOWS_NATURAL_ATTACKS",
+      "TRADER_AVOID",
+      "NO_TAKEOFF",
+      "UNBREAKABLE"
+    ]
+  },
+  {
+    "id": "kawaii_maid_dress_c_long",
+    "copy-from": "kawaii_maid_dress_c",
+    "repairs_like": "kawaii_maid_dress",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "<color_red>Eternal</color> Maid Dress (Long)",
+      "str_pl": "<color_red>Eternal</color> Maid Dress (Long)"
+    },
+    "use_action": {
+      "type": "transform",
+      "msg": "<color_red>永遠</color>のメイド服がミニスカートになりました。",
+      "target": "kawaii_maid_dress_c",
+      "menu_text": "？？？"
+    }
+  },
+  {
+    "id": "kawaii_maid_hat_c",
+    "copy-from": "maid_hat",
+    "looks_like": "kawaii_maid_hat",
+    "repairs_like": "kawaii_maid_hat",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "<color_red>Eternal</color> White Brim",
+      "str_pl": "<color_red>Eternal</color> White Brim"
+    },
+    "description": "A white headpiece with frills. You can feel some kind of <color_red>terrifying power</color> from it. It might be best not to put it on carelessly.",
+    "longest_side": "20 cm",
+    "price": "0 USD",
+    "price_postapoc": "0 USD",
+    "warmth": 0,
+    "armor": [
+      {
+        "covers": [
+          "head"
+        ],
+        "coverage": 25,
+        "rigid_layer_only": true
+      },
+      {
+        "covers": [
+          "mouth"
+        ],
+        "coverage": 0,
+        "rigid_layer_only": true
+      }
+    ],
+    "passive_effects": [
+      {
+        "has": "WORN",
+        "condition": "ALWAYS",
+        "values": [
+          {
+            "value": "STRENGTH",
+            "add": -3
+          },
+          {
+            "value": "INTELLIGENCE",
+            "add": 3
+          },
+          {
+            "value": "PERCEPTION",
+            "add": 3
+          }
+        ],
+        "mutations": [
+          "PRETTY",
+          "TABLEMANNERS",
+          "SQUEAMISH",
+          "TRUTHTELLER"
+        ]
+      }
+    ],
+    "flags": [
+      "HARD",
+      "VARSIZE",
+      "WATERPROOF",
+      "RAINPROOF",
+      "STURDY",
+      "FIX_FARSIGHT",
+      "FIX_NEARSIGHT",
+      "ZOOM",
+      "PARTIAL_DEAF",
+      "DIMENSIONAL_ANCHOR",
+      "PORTAL_PROOF",
+      "ALLOWS_NATURAL_ATTACKS",
+      "FIT",
+      "TRADER_AVOID",
+      "NO_TAKEOFF",
+      "UNBREAKABLE"
+    ]
+  }
+]

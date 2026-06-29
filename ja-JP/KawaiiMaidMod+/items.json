@@ -1,0 +1,458 @@
+[
+  {
+    "id": "kawaii_tights_black_2",
+    "copy-from": "kawaii_tights_black",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "夏用タイツ(黒)",
+      "str_pl": "夏用タイツ(黒)"
+    },
+    "description": "夏でも涼しいタイツです。",
+    "color": "dark_gray",
+    "armor": [
+      {
+        "encumbrance": 0,
+        "coverage": 100,
+        "covers": [
+          "foot_l",
+          "foot_r",
+          "leg_r",
+          "leg_l"
+        ]
+      }
+    ],
+    "weight": "100 g",
+    "volume": "250 ml",
+    "price": "1500 USD",
+    "warmth": 0
+  },
+  {
+    "id": "kawaii_tights_white_2",
+    "copy-from": "kawaii_tights_black_2",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "夏用タイツ(白)",
+      "str_pl": "夏用タイツ(白)"
+    },
+    "color": "white"
+  },
+  {
+    "id": "kawaii_boots_lss",
+    "copy-from": "kawaii_boots_hi",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "ブーツ<color_light_red>+</color>",
+      "str_pl": "ブーツ<color_light_red>+</color>"
+    },
+    "description": "とても丈夫なブーツです。",
+    "color": "dark_gray"
+  },
+  {
+    "id": "kawaii_dress_shoes_lss",
+    "copy-from": "kawaii_shoes_hi",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "ドレスシューズ<color_light_red>+</color>",
+      "str_pl": "ドレスシューズ<color_light_red>+</color>"
+    },
+    "description": "とても丈夫なドレスシューズです。",
+    "color": "dark_gray"
+  },
+  {
+    "id": "kawaii_gloves_lss",
+    "copy-from": "gloves_lsurvivor",
+    "looks_like": "gloves_white",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "category": "clothing",
+    "name": {
+      "str": "メイド手袋<color_light_red>+</color>",
+      "str_pl": "メイド手袋<color_light_red>+</color>"
+    },
+    "description": "とても丈夫なメイドさんの手袋です。",
+    "color": "white"
+  },
+  {
+    "id": "kawaii_gloves_xl_light",
+    "copy-from": "kawaii_gloves_light",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "XLメイド手袋",
+      "str_pl": "XLメイド手袋"
+    },
+    "color": "white",
+    "extend": {
+      "flags": [
+        "OVERSIZE",
+        "ALLOWS_NATURAL_ATTACKS"
+      ]
+    }
+  },
+  {
+    "id": "kawaii_gloves_xl_lss",
+    "copy-from": "kawaii_gloves_lss",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "XLメイド手袋<color_light_red>+</color>",
+      "str_pl": "XLメイド手袋<color_light_red>+</color>"
+    },
+    "color": "white",
+    "extend": {
+      "flags": [
+        "OVERSIZE",
+        "ALLOWS_NATURAL_ATTACKS"
+      ]
+    }
+  },
+  {
+    "id": "kawaii_maid_hat_lss_v2",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "category": "clothing",
+    "name": {
+      "str": "ホワイトブリム<color_light_red>+</color>",
+      "str_pl": "ホワイトブリム<color_light_red>+</color>"
+    },
+    "description": "フリルの付いた白いヘッドピースです。",
+    "weight": "15 g",
+    "volume": "1 ml",
+    "price": "55000 USD",
+    "material": [
+      "cotton"
+    ],
+    "symbol": "[",
+    "color": "white",
+    "armor": [
+      {
+        "encumbrance": [
+          5,
+          5
+        ],
+        "coverage": 100,
+        "covers": [
+          "head"
+        ]
+      }
+    ],
+    "warmth": 20,
+    "material_thickness": 5,
+    "flags": [
+      "VARSIZE",
+      "WATERPROOF",
+      "RAINPROOF",
+      "STURDY"
+    ]
+  },
+  {
+    "id": "kawaii_maid_dress_lss_v2",
+    "copy-from": "lsurvivor_suit",
+    "looks_like": "kawaii_maid_dress",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "category": "clothing",
+    "name": {
+      "str": "メイド服<color_light_red>+</color>",
+      "str_pl": "メイド服<color_light_red>+</color>"
+    },
+    "description": "フリルの付いた白いエプロンと黒いメイド服です。",
+    "material": [
+      "cotton"
+    ],
+    "color": "dark_gray",
+    "weight": "4400 g",
+    "volume": "9500 ml",
+    "price": "150000 USD",
+    "price_postapoc": "10000 USD",
+    "warmth": 5,
+    "passive_effects": [
+      {
+        "has": "WORN",
+        "condition": "ALWAYS",
+        "values": [
+          {
+            "value": "CLIMATE_CONTROL_HEAT",
+            "add": 50
+          },
+          {
+            "value": "CLIMATE_CONTROL_CHILL",
+            "add": 50
+          }
+        ]
+      }
+    ],
+    "flags": [
+      "VARSIZE",
+      "WATERPROOF",
+      "POCKETS",
+      "RAINPROOF",
+      "STURDY"
+    ]
+  },
+  {
+    "id": "kawaii_maid_dress_lss_v2_long",
+    "copy-from": "kawaii_maid_dress_lss_v2",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "メイド服(ロング)<color_light_red>+</color>",
+      "str_pl": "メイド服(ロング)<color_light_red>+</color>"
+    }
+  },
+  {
+    "id": "kawaii_maid_dress_c",
+    "copy-from": "kawaii_maid_dress",
+    "repairs_like": "kawaii_maid_dress",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "<color_red>永遠</color>のメイド服",
+      "str_pl": "<color_red>永遠</color>のメイド服"
+    },
+    "description": "フリルの付いた白いエプロンと黒いメイド服です。何か<color_red>恐ろしい力</color>を感じます。安易に着ようとしない方が良さそうです。",
+    "longest_side": "30 cm",
+    "price": "0 USD",
+    "price_postapoc": "0 USD",
+    "warmth": 0,
+    "armor": [
+      {
+        "covers": [
+          "torso"
+        ],
+        "coverage": 100,
+        "encumbrance": [
+          0,
+          0
+        ],
+        "rigid_layer_only": true
+      },
+      {
+        "covers": [
+          "leg_l",
+          "leg_r"
+        ],
+        "coverage": 95,
+        "encumbrance": [
+          0,
+          0
+        ],
+        "rigid_layer_only": true
+      },
+      {
+        "covers": [
+          "arm_l",
+          "arm_r"
+        ],
+        "coverage": 95,
+        "encumbrance": [
+          0,
+          0
+        ],
+        "rigid_layer_only": true
+      }
+    ],
+    "use_action": {
+      "type": "transform",
+      "msg": "<color_red>永遠</color>のメイド服がロングスカートになりました。",
+      "target": "kawaii_maid_dress_c_long",
+      "menu_text": "？？？"
+    },
+    "passive_effects": [
+      {
+        "has": "WORN",
+        "condition": "ALWAYS",
+        "values": [
+          {
+            "value": "STRENGTH",
+            "add": -3
+          },
+          {
+            "value": "DEXTERITY",
+            "add": 3
+          },
+          {
+            "value": "BONUS_DODGE",
+            "add": 2
+          },
+          {
+            "value": "CLIMATE_CONTROL_HEAT",
+            "add": 300
+          },
+          {
+            "value": "CLIMATE_CONTROL_CHILL",
+            "add": 300
+          }
+        ],
+        "mutations": [
+          "eternal_maid"
+        ]
+      }
+    ],
+    "flags": [
+      "HARD",
+      "VARSIZE",
+      "WATERPROOF",
+      "RAINPROOF",
+      "STURDY",
+      "ELECTRIC_IMMUNE",
+      "RAD_PROOF",
+      "FIT",
+      "ALLOWS_TAIL",
+      "ALLOWS_NATURAL_ATTACKS",
+      "TRADER_AVOID",
+      "NO_TAKEOFF",
+      "UNBREAKABLE"
+    ]
+  },
+  {
+    "id": "kawaii_maid_dress_c_long",
+    "copy-from": "kawaii_maid_dress_c",
+    "repairs_like": "kawaii_maid_dress",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "<color_red>永遠</color>のメイド服(ロング)",
+      "str_pl": "<color_red>永遠</color>のメイド服(ロング)"
+    },
+    "use_action": {
+      "type": "transform",
+      "msg": "<color_red>永遠</color>のメイド服がミニスカートになりました。",
+      "target": "kawaii_maid_dress_c",
+      "menu_text": "？？？"
+    }
+  },
+  {
+    "id": "kawaii_maid_hat_c",
+    "copy-from": "maid_hat",
+    "looks_like": "kawaii_maid_hat",
+    "repairs_like": "kawaii_maid_hat",
+    "type": "ITEM",
+    "subtypes": [
+      "ARMOR",
+      "TOOL",
+      "ARTIFACT"
+    ],
+    "name": {
+      "str": "<color_red>永遠</color>のホワイトブリム",
+      "str_pl": "<color_red>永遠</color>のホワイトブリム"
+    },
+    "description": "フリルの付いた白いヘッドピースです。何か<color_red>恐ろしい力</color>を感じます。安易に付けようとしない方が良さそうです。",
+    "longest_side": "20 cm",
+    "price": "0 USD",
+    "price_postapoc": "0 USD",
+    "warmth": 0,
+    "armor": [
+      {
+        "covers": [
+          "head"
+        ],
+        "coverage": 25,
+        "rigid_layer_only": true
+      },
+      {
+        "covers": [
+          "mouth"
+        ],
+        "coverage": 0,
+        "rigid_layer_only": true
+      }
+    ],
+    "passive_effects": [
+      {
+        "has": "WORN",
+        "condition": "ALWAYS",
+        "values": [
+          {
+            "value": "STRENGTH",
+            "add": -3
+          },
+          {
+            "value": "INTELLIGENCE",
+            "add": 3
+          },
+          {
+            "value": "PERCEPTION",
+            "add": 3
+          }
+        ],
+        "mutations": [
+          "PRETTY",
+          "TABLEMANNERS",
+          "SQUEAMISH",
+          "TRUTHTELLER"
+        ]
+      }
+    ],
+    "flags": [
+      "HARD",
+      "VARSIZE",
+      "WATERPROOF",
+      "RAINPROOF",
+      "STURDY",
+      "FIX_FARSIGHT",
+      "FIX_NEARSIGHT",
+      "ZOOM",
+      "PARTIAL_DEAF",
+      "DIMENSIONAL_ANCHOR",
+      "PORTAL_PROOF",
+      "ALLOWS_NATURAL_ATTACKS",
+      "FIT",
+      "TRADER_AVOID",
+      "NO_TAKEOFF",
+      "UNBREAKABLE"
+    ]
+  }
+]

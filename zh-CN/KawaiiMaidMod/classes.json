@@ -1,0 +1,160 @@
+[
+  {
+    "type": "profession",
+    "id": "kawaii_maid",
+    "name": "女仆(kawaii)",
+    "description": "曾在大宅工作，但大灾变那天，雇主一家唯独将她排除在外，前往不知名的远方长期旅行去了。然而，神似乎并未抛弃她。眼前是肮脏的房屋、凌乱的街道。开始工作吧。",
+    "points": 1,
+    "skills": [
+      {
+        "level": 3,
+        "name": "tailor"
+      },
+      {
+        "level": 3,
+        "name": "cooking"
+      },
+      {
+        "level": 3,
+        "name": "driving"
+      }
+    ],
+    "proficiencies": [
+      "prof_food_prep",
+      "prof_closures",
+      "prof_knife_skills",
+      "prof_knives_familiar"
+    ],
+    "items": {
+      "both": {
+        "entries": [
+          {
+            "item": "pocketwatch"
+          },
+          {
+            "item": "knife_steak"
+          },
+          {
+            "group": "charged_smart_phone"
+          }
+        ]
+      },
+      "male": {
+        "entries": [
+          {
+            "item": "briefs"
+          },
+          {
+            "item": "socks"
+          },
+          {
+            "item": "dress_shoes"
+          },
+          {
+            "item": "tux"
+          },
+          {
+            "item": "glasses_monocle"
+          },
+          {
+            "item": "collarpin"
+          }
+        ]
+      },
+      "female": {
+        "entries": [
+          {
+            "item": "panties"
+          },
+          {
+            "item": "bra"
+          },
+          {
+            "item": "stockings"
+          },
+          {
+            "item": "garter_belt"
+          },
+          {
+            "item": "dress_shoes"
+          },
+          {
+            "item": "maid_dress"
+          },
+          {
+            "item": "maid_hat"
+          },
+          {
+            "item": "corset_waist"
+          },
+          {
+            "item": "fc_hairpin"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_priest",
+    "name": "修女(kawaii)",
+    "description": "在地下深处的教堂设施中向主祈祷了数月后，回过神时世界已面目全非。不过无须悲观，因为主从不曾离去。……那么，先来祈祷吧。",
+    "points": 0,
+    "skills": [
+      {
+        "level": 3,
+        "name": "speech"
+      }
+    ],
+    "items": {
+      "both": [
+        "kawaii_sister_veil",
+        "socks",
+        "dress_shoes",
+        "kawaii_sister_dress",
+        "holy_symbol"
+      ],
+      "male": [
+        "briefs"
+      ],
+      "female": [
+        "kawaii_maid_panties",
+        "kawaii_maid_bra"
+      ]
+    }
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_student",
+    "name": "学生(kawaii)",
+    "description": "大灾变之前，一直盼着学校能每天都放假，看来愿望成真了。",
+    "points": 0,
+    "skills": [
+      {
+        "level": 3,
+        "name": "speech"
+      }
+    ],
+    "items": {
+      "both": [
+        "kawaii_maid_megane_02",
+        "kawaii_socks_white",
+        "kawaii_sailor_fuku",
+        "kawaii_loafer",
+        "ZSG",
+        "backpack",
+        "textbook_speech",
+        "story_book",
+        "howto_computer",
+        "novel_coa"
+      ],
+      "male": [
+        "boxer_shorts"
+      ],
+      "female": [
+        "kawaii_maid_simapan_pink",
+        "kawaii_maid_simabura_pink"
+      ]
+    }
+  }
+]

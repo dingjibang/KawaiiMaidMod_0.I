@@ -1,0 +1,45 @@
+[
+  {
+    "id": "kawaii_death_scythe_replica",
+    "type": "ITEM",
+    "symbol": "/",
+    "color": "light_gray",
+    "name": {
+      "str": "Kawaiiデスサイズ・レプリカ",
+      "str_pl": "Kawaiiデスサイズ・レプリカ"
+    },
+    "description": "死神が使っていたといういわく付きの大きな鎌、のレプリカDeath。使わないときに折りたためるようになっています。",
+    "price": "10000 USD",
+    "material": [
+      "steel"
+    ],
+    "flags": [
+      "DURABLE_MELEE",
+      "REACH_ATTACK",
+      "REACH3",
+      "NONCONDUCTIVE",
+      "SHEATH_SPEAR"
+    ],
+    "weapon_category": [
+      "HOOKING_WEAPONRY",
+      "POLEARMS"
+    ],
+    "techniques": [
+      "WBLOCK_2",
+      "VORPAL"
+    ],
+    "weight": "1600 g",
+    "volume": "2000 ml",
+    "longest_side": "90 cm",
+    "melee_damage": {
+      "bash": 35,
+      "cut": 45
+    },
+    "to_hit": {
+      "grip": "weapon",
+      "length": "long",
+      "surface": "line",
+      "balance": "good"
+    }
+  }
+]

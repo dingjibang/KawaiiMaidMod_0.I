@@ -1,0 +1,114 @@
+[
+  {
+    "type": "ITEM",
+    "subtypes": [
+      "AMMO"
+    ],
+    "id": "kawaii_arrow_ribbon",
+    "price": "1000 USD",
+    "name": {
+      "str": "箭(蝴蝶结)[kawaii]",
+      "str_pl": "箭(蝴蝶结)[kawaii]"
+    },
+    "symbol": "=",
+    "color": "green",
+    "description": "装饰了蝴蝶结的箭。特意耗费工夫做得可爱，从而产生眷恋，利用不想浪费的心情实现高回收率的高级心理战术。由于只使用印花布料上可爱的部分，因此布料消耗十分奢侈。",
+    "material": "wood",
+    "volume": "1 ml",
+    "weight": "40 g",
+    "melee_damage": {
+      "bash": 2,
+      "cut": 1
+    },
+    "ammo_type": "arrow",
+    "damage": {
+      "damage_type": "stab",
+      "constant_damage_multiplier": 1.0
+    },
+    "dispersion": 120,
+    "loudness": 0,
+    "count": 10,
+    "critical_multiplier": 10,
+    "effects": [
+      "RECOVER_50"
+    ],
+    "longest_side": "76 cm"
+  },
+  {
+    "type": "ITEM",
+    "subtypes": [
+      "AMMO"
+    ],
+    "id": "kawaii_arrow_feather",
+    "price": "1000 USD",
+    "name": {
+      "str": "箭(羽毛)[kawaii]",
+      "str_pl": "箭(羽毛)[kawaii]"
+    },
+    "symbol": "=",
+    "color": "green",
+    "description": "锐利的轮廓与美丽的羽毛装饰引人注目的箭。因极为轻细而乍看之下似乎不可靠，但通过理解生物与机械的构造，可精准贯穿目标的弱点并造成致命伤。若无医学与机械知识，以及作为射手足够的技术与经验，这种想法是无法诞生的吧。",
+    "material": "plastic",
+    "volume": "1 ml",
+    "weight": "20 g",
+    "melee_damage": {
+      "bash": 2,
+      "cut": 1
+    },
+    "ammo_type": "arrow",
+    "damage": {
+      "damage_type": "stab",
+      "armor_penetration": 20,
+      "constant_damage_multiplier": 2.0
+    },
+    "range": 8,
+    "dispersion": 50,
+    "loudness": 0,
+    "count": 10,
+    "critical_multiplier": 10,
+    "effects": [
+      "RECOVER_80"
+    ],
+    "longest_side": "76 cm"
+  },
+  {
+    "type": "ITEM",
+    "subtypes": [
+      "AMMO"
+    ],
+    "id": "kawaii_arrow_little_mary",
+    "price": "1000 USD",
+    "name": {
+      "str": "箭(LittleMary)[kawaii]",
+      "str_pl": "箭(LittleMary)[kawaii]"
+    },
+    "symbol": "=",
+    "color": "green",
+    "description": "【Alice & Maria】品牌的箭。与同品牌弓【SHELIA】同时发布，虽是消耗品却搭载了超小型触摸显示屏，通过适当调整周身缠绕的电磁刀刃形状，能对一切目标发挥出异次元的威力。",
+    "material": [
+      "kawaii_amsteel",
+      "kawaii_amplastic"
+    ],
+    "volume": "2 ml",
+    "weight": "140 g",
+    "melee_damage": {
+      "bash": 2,
+      "cut": 1
+    },
+    "ammo_type": "arrow",
+    "damage": {
+      "damage_type": "stab",
+      "armor_penetration": 50,
+      "constant_damage_multiplier": 2.0
+    },
+    "range": 10,
+    "dispersion": 70,
+    "loudness": 0,
+    "count": 10,
+    "critical_multiplier": 10,
+    "effects": [
+      "RECOVER_80"
+    ],
+    "longest_side": "76 cm"
+  }
+]

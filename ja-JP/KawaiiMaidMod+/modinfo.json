@@ -1,0 +1,11 @@
+[
+  {
+    "type": "MOD_INFO",
+    "id": "KawaiiMaidMod+",
+    "name": "KawaiiMaidMod<color_light_red>+</color>",
+    "authors": "Crimm",
+    "description": "KawaiiMaidMod用のアイテム・職業などを追加します。",
+    "dependencies": [ "KawaiiMaidMod" ],
+    "category": "content"
+  }
+]

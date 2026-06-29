@@ -1,0 +1,540 @@
+[
+  {
+    "type": "mutation",
+    "id": "EYE_BLUE_JP",
+    "name": "KMM 瞳色(浅蓝)",
+    "points": 0,
+    "description": "瞳色为浅蓝。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "eyes_cute"
+    ],
+    "types": [
+      "eye_color"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "EYE_BLUE_JP_2",
+    "name": "KMM 瞳色(深蓝)",
+    "points": 0,
+    "description": "瞳色为深蓝。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "eyes_cute"
+    ],
+    "types": [
+      "eye_color"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "EYE_BROWN_JP",
+    "name": "KMM 瞳色(浅棕)",
+    "points": 0,
+    "description": "瞳色为浅棕。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "eyes_cute"
+    ],
+    "types": [
+      "eye_color"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "EYE_BROWN_JP_2",
+    "name": "KMM 瞳色(深棕)",
+    "points": 0,
+    "description": "瞳色为深棕。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "eyes_cute"
+    ],
+    "types": [
+      "eye_color"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "EYE_GRAY_JP",
+    "name": "KMM 瞳色(浅灰)",
+    "points": 0,
+    "description": "瞳色为浅灰。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "eyes_cute"
+    ],
+    "types": [
+      "eye_color"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "EYE_GRAY_JP_2",
+    "name": "KMM 瞳色(深灰)",
+    "points": 0,
+    "description": "瞳色为深灰。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "eyes_cute"
+    ],
+    "types": [
+      "eye_color"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "EYE_RED_JP",
+    "name": "KMM 瞳色(浅红)",
+    "points": 0,
+    "description": "瞳色为浅红。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "eyes_cute"
+    ],
+    "types": [
+      "eye_color"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "EYE_RED_JP_2",
+    "name": "KMM 瞳色(深红)",
+    "points": 0,
+    "description": "瞳色为深红。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "eyes_cute"
+    ],
+    "types": [
+      "eye_color"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "EYE_GREEN_JP",
+    "name": "KMM 瞳色(浅绿)",
+    "points": 0,
+    "description": "瞳色为浅绿。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "eyes_cute"
+    ],
+    "types": [
+      "eye_color"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "EYE_GREEN_JP_2",
+    "name": "KMM 瞳色(深绿)",
+    "points": 0,
+    "description": "瞳色为深绿。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "eyes_cute"
+    ],
+    "types": [
+      "eye_color"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "EYE_YELLOW_JP",
+    "name": "KMM 瞳色(浅黄)",
+    "points": 0,
+    "description": "瞳色为浅黄。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "eyes_cute"
+    ],
+    "types": [
+      "eye_color"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "EYE_YELLOW_JP_2",
+    "name": "KMM 瞳色(深黄)",
+    "points": 0,
+    "description": "瞳色为深黄。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "eyes_cute"
+    ],
+    "types": [
+      "eye_color"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "EYE_PURPLE_JP",
+    "name": "KMM 瞳色(浅紫)",
+    "points": 0,
+    "description": "瞳色为浅紫。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "eyes_cute"
+    ],
+    "types": [
+      "eye_color"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "EYE_PURPLE_JP_2",
+    "name": "KMM 瞳色(深紫)",
+    "points": 0,
+    "description": "瞳色为深紫。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "eyes_cute"
+    ],
+    "types": [
+      "eye_color"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "SKIN_PALE_JP",
+    "name": "KMM 肤色(白)",
+    "points": 0,
+    "description": "肤色为白色。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "types": [
+      "skin_tone"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "SKIN_LIGHT_JP",
+    "name": "KMM 肤色(浅橙)",
+    "points": 0,
+    "description": "肤色为浅橙色。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "types": [
+      "skin_tone"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "SKIN_MEDIUM_JP",
+    "name": "KMM 肤色(淡褐)",
+    "points": 0,
+    "description": "肤色为淡褐色。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "types": [
+      "skin_tone"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "SKIN_TAN_JP",
+    "name": "KMM 肤色(红褐)",
+    "points": 0,
+    "description": "肤色为红褐色。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "types": [
+      "skin_tone"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "SKIN_DARK_JP",
+    "name": "KMM 肤色(茶褐)",
+    "points": 0,
+    "description": "肤色为茶褐色。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "types": [
+      "skin_tone"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "SKIN_PINK_JP",
+    "name": "KMM 肤色(粉色)",
+    "points": 0,
+    "description": "肤色为粉色。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "types": [
+      "skin_tone"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "hair1blondjp",
+    "name": "KMM 发色(金)",
+    "points": 0,
+    "description": "金发。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "hair_blond",
+      "hair_cute"
+    ],
+    "types": [
+      "hair_style"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "hair1redjp",
+    "name": "KMM 发色(红)",
+    "points": 0,
+    "description": "红发。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "hair_red",
+      "hair_cute"
+    ],
+    "types": [
+      "hair_style"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "hair1brownjp",
+    "name": "KMM 发色(棕)",
+    "points": 0,
+    "description": "棕发。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "hair_brown",
+      "hair_cute"
+    ],
+    "types": [
+      "hair_style"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "hair1blackjp",
+    "name": "KMM 发色(黑)",
+    "points": 0,
+    "description": "黑发。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "hair_black",
+      "hair_cute"
+    ],
+    "types": [
+      "hair_style"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "hair1whitejp",
+    "name": "KMM 发色(白)",
+    "points": 0,
+    "description": "白发。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "hair_white",
+      "hair_cute"
+    ],
+    "types": [
+      "hair_style"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "hair1greyjp",
+    "name": "KMM 发色(灰)",
+    "points": 0,
+    "description": "灰发。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "hair_grey",
+      "hair_cute"
+    ],
+    "types": [
+      "hair_style"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "hair1pinkjp",
+    "name": "KMM 发色(粉色)",
+    "points": 0,
+    "description": "粉色头发。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "hair_pink",
+      "hair_cute"
+    ],
+    "types": [
+      "hair_style"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "hair1orangejp",
+    "name": "KMM 发色(橙色)",
+    "points": 0,
+    "description": "橙色头发。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "hair_orange",
+      "hair_cute"
+    ],
+    "types": [
+      "hair_style"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "hair1bluejp",
+    "name": "KMM 发色(蓝)",
+    "points": 0,
+    "description": "蓝色头发。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "hair_blue",
+      "hair_cute"
+    ],
+    "types": [
+      "hair_style"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "hair1greenjp",
+    "name": "KMM 发色(绿)",
+    "points": 0,
+    "description": "绿色头发。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "hair_green",
+      "hair_cute"
+    ],
+    "types": [
+      "hair_style"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "hair1aquajp",
+    "name": "KMM 发色(青绿)",
+    "points": 0,
+    "description": "青绿色头发。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "hair_aqua",
+      "hair_cute"
+    ],
+    "types": [
+      "hair_style"
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "hair1purplejp",
+    "name": "KMM 发色(紫)",
+    "points": 0,
+    "description": "紫色头发。(KawaiiMaidMod)",
+    "starting_trait": true,
+    "vanity": true,
+    "valid": false,
+    "player_display": false,
+    "flags": [
+      "hair_purple",
+      "hair_cute"
+    ],
+    "types": [
+      "hair_style"
+    ]
+  }
+]

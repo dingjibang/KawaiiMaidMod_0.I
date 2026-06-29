@@ -1,0 +1,1444 @@
+[
+  {
+    "id": "kawaii_selfbow",
+    "type": "ITEM",
+    "subtypes": [
+      "GUN",
+      "ARMOR",
+      "TOOL"
+    ],
+    "symbol": "(",
+    "color": "yellow",
+    "name": {
+      "str": "自制弓[kawaii]",
+      "str_pl": "自制弓[kawaii]"
+    },
+    "description": "用边角木料自制的弓。缠上了毫无实用性的藤蔓装饰，透着玩心的一品。",
+    "price": "10000 USD",
+    "material": [
+      "wood"
+    ],
+    "flags": [
+      "FIRE_TWOHAND",
+      "RELOAD_AND_SHOOT",
+      "PRIMITIVE_RANGED_WEAPON",
+      "BELTED",
+      "WATER_FRIENDLY",
+      "SHEATH_BOW",
+      "WATERPROOF_GUN",
+      "NEVER_JAMS"
+    ],
+    "ammo_effects": [
+      "NEVER_MISFIRES"
+    ],
+    "skill": "archery",
+    "ammo": [
+      "arrow"
+    ],
+    "weight": "1000 g",
+    "volume": "10 ml",
+    "melee_damage": {
+      "bash": 6
+    },
+    "material_thickness": 1,
+    "armor": [
+      {
+        "encumbrance": 20,
+        "coverage": 10,
+        "covers": [
+          "torso"
+        ],
+        "specifically_covers": [
+          "torso_hanging_back"
+        ]
+      }
+    ],
+    "reload_noise_volume": 3,
+    "loudness": 6,
+    "ranged_damage": {
+      "damage_type": "stab",
+      "amount": 5
+    },
+    "range": 8,
+    "dispersion": 900,
+    "durability": 6,
+    "clip_size": 1,
+    "pocket_data": [
+      {
+        "pocket_type": "MAGAZINE",
+        "ammo_restriction": {
+          "arrow": 1
+        }
+      }
+    ],
+    "reload": 50,
+    "min_strength": 6,
+    "longest_side": "120 cm"
+  },
+  {
+    "id": "kawaii_custombow_v1",
+    "type": "ITEM",
+    "subtypes": [
+      "GUN",
+      "ARMOR",
+      "TOOL"
+    ],
+    "symbol": "(",
+    "color": "yellow",
+    "name": {
+      "str": "定制弓(Ver.1)[kawaii]",
+      "str_pl": "定制弓(Ver.1)[kawaii]"
+    },
+    "description": "基于以往经验精选材料、精心加工而成的自制弓。牢固固定弓弦的巧思与贴合自身的设计，使其非常称手。蓝色胶带的点缀也未曾忘记玩心。",
+    "price": "20000 USD",
+    "material": [
+      "wood"
+    ],
+    "flags": [
+      "FIRE_TWOHAND",
+      "RELOAD_AND_SHOOT",
+      "PRIMITIVE_RANGED_WEAPON",
+      "BELTED",
+      "WATER_FRIENDLY",
+      "SHEATH_BOW",
+      "WATERPROOF_GUN",
+      "NEVER_JAMS"
+    ],
+    "ammo_effects": [
+      "NEVER_MISFIRES"
+    ],
+    "skill": "archery",
+    "min_strength": 6,
+    "ammo": [
+      "arrow"
+    ],
+    "weight": "500 g",
+    "volume": "12 ml",
+    "melee_damage": {
+      "bash": 8
+    },
+    "material_thickness": 1,
+    "armor": [
+      {
+        "encumbrance": 20,
+        "coverage": 10,
+        "covers": [
+          "torso"
+        ],
+        "specifically_covers": [
+          "torso_hanging_back"
+        ]
+      }
+    ],
+    "reload_noise_volume": 4,
+    "loudness": 6,
+    "ranged_damage": {
+      "damage_type": "stab",
+      "amount": 7
+    },
+    "range": 12,
+    "dispersion": 870,
+    "durability": 8,
+    "clip_size": 1,
+    "pocket_data": [
+      {
+        "pocket_type": "MAGAZINE",
+        "ammo_restriction": {
+          "arrow": 1
+        }
+      }
+    ],
+    "reload": 120,
+    "longest_side": "150 cm"
+  },
+  {
+    "id": "kawaii_custombow_v2",
+    "type": "ITEM",
+    "subtypes": [
+      "GUN",
+      "ARMOR",
+      "TOOL"
+    ],
+    "symbol": "(",
+    "color": "yellow",
+    "name": {
+      "str": "定制弓(Ver.2)[kawaii]",
+      "str_pl": "定制弓(Ver.2)[kawaii]"
+    },
+    "description": "定制弓(Ver.1)的改良版。通过钢材加固框架，性能大幅提升，且可加装扩展部件。框架造型使其易于固定，背负时也不易碍事。",
+    "price": "25000 USD",
+    "material": [
+      "wood",
+      "steel"
+    ],
+    "flags": [
+      "FIRE_TWOHAND",
+      "RELOAD_AND_SHOOT",
+      "PRIMITIVE_RANGED_WEAPON",
+      "BELTED",
+      "WATER_FRIENDLY",
+      "SHEATH_BOW",
+      "WATERPROOF_GUN",
+      "NEVER_JAMS"
+    ],
+    "ammo_effects": [
+      "NEVER_MISFIRES"
+    ],
+    "skill": "archery",
+    "min_strength": 8,
+    "ammo": [
+      "arrow"
+    ],
+    "weight": "700 g",
+    "volume": "12 ml",
+    "melee_damage": {
+      "bash": 11
+    },
+    "material_thickness": 1,
+    "armor": [
+      {
+        "encumbrance": 10,
+        "coverage": 10,
+        "covers": [
+          "torso"
+        ],
+        "specifically_covers": [
+          "torso_hanging_back"
+        ]
+      }
+    ],
+    "reload_noise_volume": 4,
+    "loudness": 6,
+    "ranged_damage": {
+      "damage_type": "stab",
+      "amount": 9
+    },
+    "range": 14,
+    "dispersion": 840,
+    "durability": 10,
+    "clip_size": 1,
+    "pocket_data": [
+      {
+        "pocket_type": "MAGAZINE",
+        "ammo_restriction": {
+          "arrow": 1
+        }
+      }
+    ],
+    "reload": 110,
+    "valid_mod_locations": [
+      [
+        "underbarrel",
+        1
+      ],
+      [
+        "sights",
+        1
+      ],
+      [
+        "accessories",
+        2
+      ]
+    ],
+    "longest_side": "150 cm"
+  },
+  {
+    "id": "kawaii_custombow_v3",
+    "type": "ITEM",
+    "subtypes": [
+      "GUN",
+      "ARMOR",
+      "TOOL"
+    ],
+    "symbol": "(",
+    "color": "yellow",
+    "name": {
+      "str": "定制弓(Ver.3)[kawaii]",
+      "str_pl": "定制弓(Ver.3)[kawaii]"
+    },
+    "description": "定制弓(Ver.2)的改良版。进一步扩展框架的同时，对本体木质部分也施加了强力补强，成就了完全不像手工制品的绝佳好弓。",
+    "price": "55000 USD",
+    "material": [
+      "steel",
+      "plastic"
+    ],
+    "flags": [
+      "FIRE_TWOHAND",
+      "RELOAD_AND_SHOOT",
+      "PRIMITIVE_RANGED_WEAPON",
+      "BELTED",
+      "WATER_FRIENDLY",
+      "SHEATH_BOW",
+      "WATERPROOF_GUN",
+      "NEVER_JAMS"
+    ],
+    "ammo_effects": [
+      "NEVER_MISFIRES"
+    ],
+    "skill": "archery",
+    "min_strength": 10,
+    "ammo": [
+      "arrow"
+    ],
+    "weight": "850 g",
+    "volume": "14 ml",
+    "melee_damage": {
+      "bash": 15
+    },
+    "material_thickness": 1,
+    "armor": [
+      {
+        "encumbrance": 10,
+        "coverage": 10,
+        "covers": [
+          "torso"
+        ],
+        "specifically_covers": [
+          "torso_hanging_back"
+        ]
+      }
+    ],
+    "reload_noise_volume": 4,
+    "loudness": 6,
+    "ranged_damage": {
+      "damage_type": "stab",
+      "amount": 11
+    },
+    "range": 16,
+    "dispersion": 810,
+    "durability": 10,
+    "clip_size": 1,
+    "pocket_data": [
+      {
+        "pocket_type": "MAGAZINE",
+        "ammo_restriction": {
+          "arrow": 1
+        }
+      }
+    ],
+    "reload": 100,
+    "to_hit": 1,
+    "valid_mod_locations": [
+      [
+        "underbarrel",
+        1
+      ],
+      [
+        "sights",
+        1
+      ],
+      [
+        "accessories",
+        2
+      ],
+      [
+        "stabilizer",
+        1
+      ],
+      [
+        "dampening",
+        1
+      ]
+    ],
+    "longest_side": "150 cm"
+  },
+  {
+    "id": "kawaii_shieldbow",
+    "type": "ITEM",
+    "subtypes": [
+      "GUN",
+      "ARMOR",
+      "TOOL"
+    ],
+    "symbol": "(",
+    "color": "yellow",
+    "name": {
+      "str": "盾弓[kawaii]",
+      "str_pl": "盾弓[kawaii]"
+    },
+    "description": "在坚硬沉重的木制框架正面布满锐利金属针的极重之弓。比起弓的性能，更是作为能攻击的盾而制作。……会有出场机会吗？",
+    "price": "25000 USD",
+    "material": [
+      "wood",
+      "steel"
+    ],
+    "flags": [
+      "FIRE_TWOHAND",
+      "RELOAD_AND_SHOOT",
+      "PRIMITIVE_RANGED_WEAPON",
+      "BELTED",
+      "WATER_FRIENDLY",
+      "SHEATH_BOW",
+      "WATERPROOF_GUN",
+      "NEVER_JAMS"
+    ],
+    "ammo_effects": [
+      "NEVER_MISFIRES"
+    ],
+    "skill": "archery",
+    "techniques": [
+      "WBLOCK_2",
+      "DEF_DISARM"
+    ],
+    "min_strength": 8,
+    "ammo": [
+      "arrow"
+    ],
+    "weight": "1500 g",
+    "volume": "12 ml",
+    "melee_damage": {
+      "bash": 35,
+      "cut": 15
+    },
+    "material_thickness": 1,
+    "armor": [
+      {
+        "encumbrance": 10,
+        "coverage": 10,
+        "covers": [
+          "torso"
+        ],
+        "specifically_covers": [
+          "torso_hanging_back"
+        ]
+      }
+    ],
+    "reload_noise_volume": 4,
+    "loudness": 6,
+    "ranged_damage": {
+      "damage_type": "stab",
+      "amount": 9
+    },
+    "range": 6,
+    "dispersion": 900,
+    "durability": 10,
+    "clip_size": 1,
+    "pocket_data": [
+      {
+        "pocket_type": "MAGAZINE",
+        "ammo_restriction": {
+          "arrow": 1
+        }
+      }
+    ],
+    "reload": 600,
+    "longest_side": "150 cm"
+  },
+  {
+    "id": "kawaii_shelia_off",
+    "type": "ITEM",
+    "subtypes": [
+      "GUN",
+      "ARMOR",
+      "TOOL"
+    ],
+    "category": "weapons",
+    "symbol": "(",
+    "color": "yellow",
+    "name": {
+      "str": "SHELIA(收纳)[kawaii]",
+      "str_pl": "SHELIA(收纳)[kawaii]"
+    },
+    "description": "世界顶级女仆时装品牌【Alice & Maria】不知出于何种想法而突然发布、令全世界陷入混乱的时尚防身用具系列【Kawaii Combat】第一弹。从其浓重体现了该品牌特征的设计中完全无法想象的高功能性，导致关联企业接连破产，因而被称为【噩梦之谢莉亚】。拥有独特的变形机构，能应对任何距离。",
+    "price": "9900 USD",
+    "material": [
+      "kawaii_amsteel"
+    ],
+    "flags": [
+      "FIRE_TWOHAND",
+      "RELOAD_AND_SHOOT",
+      "PRIMITIVE_RANGED_WEAPON",
+      "BELTED",
+      "WATER_FRIENDLY",
+      "SHEATH_KNIFE",
+      "SHEATH_BOW",
+      "WATERPROOF_GUN",
+      "NEVER_JAMS",
+      "UNBREAKABLE_MELEE"
+    ],
+    "ammo_effects": [
+      "NEVER_MISFIRES"
+    ],
+    "skill": "archery",
+    "ammo": [
+      "arrow"
+    ],
+    "material_thickness": 1,
+    "armor": [
+      {
+        "encumbrance": 10,
+        "coverage": 10,
+        "covers": [
+          "torso"
+        ],
+        "specifically_covers": [
+          "torso_hanging_back"
+        ]
+      }
+    ],
+    "reload_noise_volume": 4,
+    "loudness": 6,
+    "range": 1,
+    "dispersion": 800,
+    "durability": 10,
+    "clip_size": 1,
+    "pocket_data": [
+      {
+        "pocket_type": "MAGAZINE",
+        "ammo_restriction": {
+          "arrow": 1
+        }
+      }
+    ],
+    "reload": 100,
+    "techniques": [
+      "WBLOCK_2",
+      "DEF_DISARM"
+    ],
+    "min_strength": 10,
+    "weight": "250 g",
+    "volume": "2 ml",
+    "melee_damage": {
+      "bash": 15,
+      "cut": 15
+    },
+    "to_hit": 5,
+    "weapon_category": [
+      "KNIVES"
+    ],
+    "valid_mod_locations": [
+      [
+        "underbarrel",
+        1
+      ],
+      [
+        "sights",
+        1
+      ],
+      [
+        "accessories",
+        2
+      ],
+      [
+        "stabilizer",
+        1
+      ],
+      [
+        "dampening",
+        1
+      ]
+    ],
+    "modes": [
+      [
+        "DEFAULT",
+        "disassembled",
+        0,
+        [
+          "MELEE"
+        ]
+      ]
+    ],
+    "use_action": {
+      "type": "transform",
+      "need_wielding": true,
+      "msg": "SHELIAを展開しました。",
+      "target": "kawaii_shelia_on",
+      "ammo_scale": 0,
+      "menu_text": "展開する"
+    },
+    "longest_side": "30 cm"
+  },
+  {
+    "id": "kawaii_shelia_on",
+    "type": "ITEM",
+    "subtypes": [
+      "GUN",
+      "ARMOR",
+      "TOOL"
+    ],
+    "symbol": "(",
+    "color": "yellow",
+    "name": {
+      "str": "SHELIA(展开)[kawaii]",
+      "str_pl": "SHELIA(展开)[kawaii]"
+    },
+    "description": "世界顶级女仆时装品牌【Alice & Maria】不知出于何种想法而突然发布、令全世界陷入混乱的时尚防身用具系列【Kawaii Combat】第一弹。从其浓重体现了该品牌特征的设计中完全无法想象的高功能性，导致关联企业接连破产，因而被称为【噩梦之谢莉亚】。拥有独特的变形机构，能应对任何距离。",
+    "price": "9900 USD",
+    "material": [
+      "kawaii_amsteel"
+    ],
+    "flags": [
+      "FIRE_TWOHAND",
+      "RELOAD_AND_SHOOT",
+      "PRIMITIVE_RANGED_WEAPON",
+      "BELTED",
+      "WATER_FRIENDLY",
+      "SHEATH_BOW",
+      "WATERPROOF_GUN",
+      "NEVER_JAMS",
+      "UNBREAKABLE_MELEE"
+    ],
+    "ammo_effects": [
+      "NEVER_MISFIRES"
+    ],
+    "skill": "archery",
+    "min_strength": 10,
+    "ammo": [
+      "arrow"
+    ],
+    "weight": "250 g",
+    "volume": "7 ml",
+    "melee_damage": {
+      "bash": 15
+    },
+    "material_thickness": 1,
+    "armor": [
+      {
+        "encumbrance": 10,
+        "coverage": 10,
+        "covers": [
+          "torso"
+        ],
+        "specifically_covers": [
+          "torso_hanging_back"
+        ]
+      }
+    ],
+    "reload_noise_volume": 4,
+    "loudness": 6,
+    "ranged_damage": {
+      "damage_type": "stab",
+      "amount": 18
+    },
+    "range": 18,
+    "dispersion": 800,
+    "durability": 10,
+    "clip_size": 1,
+    "pocket_data": [
+      {
+        "pocket_type": "MAGAZINE",
+        "ammo_restriction": {
+          "arrow": 1
+        }
+      }
+    ],
+    "reload": 100,
+    "to_hit": 5,
+    "valid_mod_locations": [
+      [
+        "underbarrel",
+        1
+      ],
+      [
+        "sights",
+        1
+      ],
+      [
+        "accessories",
+        2
+      ],
+      [
+        "stabilizer",
+        1
+      ],
+      [
+        "dampening",
+        1
+      ]
+    ],
+    "use_action": {
+      "type": "transform",
+      "need_wielding": true,
+      "msg": "SHELIAを格納しました。",
+      "target": "kawaii_shelia_off",
+      "ammo_scale": 0,
+      "menu_text": "格納する"
+    },
+    "longest_side": "120 cm"
+  },
+  {
+    "id": "kawaii_leila",
+    "type": "ITEM",
+    "subtypes": [
+      "GUN",
+      "ARMOR",
+      "TOOL"
+    ],
+    "symbol": "(",
+    "color": "yellow",
+    "name": {
+      "str": "LEILA[kawaii]",
+      "str_pl": "LEILA[kawaii]"
+    },
+    "description": "世界顶级女仆时装品牌【Alice & Maria】不知出于何种想法而突然发布、令全世界陷入混乱的时尚防身用具系列【Kawaii Combat】第二弹。正如其名，两端饰有天使羽翼般的装饰，而与那优雅装饰形成鲜明对比的是，手部由坚固的金属板防护。该金属板采用的素材与本品同步发布，尽管极轻却兼具柔韧性与耐久性，曾被期待为下一代金属材料，但过高的制造成本使其最终只在极为有限的领域得到了采用。",
+    "price": "30000 USD",
+    "material": [
+      "kawaii_amsteel"
+    ],
+    "flags": [
+      "FIRE_TWOHAND",
+      "RELOAD_AND_SHOOT",
+      "PRIMITIVE_RANGED_WEAPON",
+      "BELTED",
+      "WATER_FRIENDLY",
+      "SHEATH_BOW",
+      "WATERPROOF_GUN",
+      "NEVER_JAMS",
+      "UNBREAKABLE_MELEE"
+    ],
+    "ammo_effects": [
+      "NEVER_MISFIRES"
+    ],
+    "skill": "archery",
+    "min_strength": 10,
+    "ammo": "arrow",
+    "weight": "450 g",
+    "volume": "6 ml",
+    "melee_damage": {
+      "bash": 15
+    },
+    "material_thickness": 3,
+    "armor": [
+      {
+        "encumbrance": 10,
+        "coverage": 10,
+        "covers": [
+          "torso"
+        ],
+        "specifically_covers": [
+          "torso_hanging_back"
+        ]
+      }
+    ],
+    "reload_noise_volume": 4,
+    "loudness": 6,
+    "ranged_damage": {
+      "damage_type": "stab",
+      "amount": 20
+    },
+    "range": 20,
+    "dispersion": 800,
+    "durability": 10,
+    "clip_size": 1,
+    "pocket_data": [
+      {
+        "pocket_type": "MAGAZINE",
+        "ammo_restriction": {
+          "arrow": 1
+        }
+      }
+    ],
+    "reload": 120,
+    "to_hit": 3,
+    "valid_mod_locations": [
+      [
+        "underbarrel",
+        1
+      ],
+      [
+        "sights",
+        1
+      ],
+      [
+        "accessories",
+        2
+      ],
+      [
+        "stabilizer",
+        1
+      ],
+      [
+        "dampening",
+        1
+      ]
+    ],
+    "longest_side": "180 cm"
+  },
+  {
+    "id": "kawaii_daikyu",
+    "type": "ITEM",
+    "subtypes": [
+      "GUN",
+      "ARMOR",
+      "TOOL"
+    ],
+    "symbol": "(",
+    "color": "yellow",
+    "name": {
+      "str": "大弓[kawaii]",
+      "str_pl": "大弓[kawaii]"
+    },
+    "description": "巨大的日本弓。使用它需要极其高超的技艺，但射出的箭将贯穿万物。勿忘残心。",
+    "price": "50000 USD",
+    "material": [
+      "wood"
+    ],
+    "flags": [
+      "FIRE_TWOHAND",
+      "RELOAD_AND_SHOOT",
+      "PRIMITIVE_RANGED_WEAPON",
+      "BELTED",
+      "WATER_FRIENDLY",
+      "SHEATH_BOW",
+      "WATERPROOF_GUN",
+      "NEVER_JAMS"
+    ],
+    "skill": "archery",
+    "min_strength": 10,
+    "ammo": [
+      "arrow"
+    ],
+    "weight": "950 g",
+    "volume": "18 ml",
+    "melee_damage": {
+      "bash": 10
+    },
+    "to_hit": 3,
+    "material_thickness": 1,
+    "armor": [
+      {
+        "encumbrance": 10,
+        "coverage": 10,
+        "covers": [
+          "torso"
+        ],
+        "specifically_covers": [
+          "torso_hanging_back"
+        ]
+      }
+    ],
+    "reload_noise_volume": 4,
+    "loudness": 6,
+    "ranged_damage": {
+      "damage_type": "stab",
+      "amount": 25
+    },
+    "range": 25,
+    "dispersion": 90,
+    "durability": 10,
+    "clip_size": 1,
+    "pocket_data": [
+      {
+        "pocket_type": "MAGAZINE",
+        "ammo_restriction": {
+          "arrow": 1
+        }
+      }
+    ],
+    "reload": 500,
+    "longest_side": "180 cm"
+  },
+  {
+    "id": "kawaii_glass_bow",
+    "type": "ITEM",
+    "subtypes": [
+      "GUN",
+      "ARMOR",
+      "TOOL"
+    ],
+    "symbol": "(",
+    "color": "yellow",
+    "name": {
+      "str": "玻璃弓[kawaii]",
+      "str_pl": "玻璃弓[kawaii]"
+    },
+    "description": "使用玻璃制成的弓。以碳纤维材料实现了弓臂的弯曲。本体虽重，但借助杠杆原理可非常轻巧地拉开。",
+    "price": "50000 USD",
+    "material": [
+      "kawaii_glass",
+      "kevlar"
+    ],
+    "flags": [
+      "FIRE_TWOHAND",
+      "RELOAD_AND_SHOOT",
+      "PRIMITIVE_RANGED_WEAPON",
+      "BELTED",
+      "WATER_FRIENDLY",
+      "SHEATH_BOW",
+      "WATERPROOF_GUN",
+      "NEVER_JAMS",
+      "UNBREAKABLE_MELEE"
+    ],
+    "skill": "archery",
+    "min_strength": 10,
+    "ammo": [
+      "arrow"
+    ],
+    "weight": "1200 g",
+    "volume": "10 ml",
+    "melee_damage": {
+      "bash": 1
+    },
+    "to_hit": 1,
+    "material_thickness": 1,
+    "armor": [
+      {
+        "encumbrance": 20,
+        "coverage": 10,
+        "covers": [
+          "torso"
+        ],
+        "specifically_covers": [
+          "torso_hanging_back"
+        ]
+      }
+    ],
+    "reload_noise_volume": 4,
+    "loudness": 6,
+    "ranged_damage": {
+      "damage_type": "stab",
+      "amount": 15
+    },
+    "range": 15,
+    "dispersion": 700,
+    "durability": 1,
+    "clip_size": 1,
+    "pocket_data": [
+      {
+        "pocket_type": "MAGAZINE",
+        "ammo_restriction": {
+          "arrow": 1
+        }
+      }
+    ],
+    "reload": 100,
+    "valid_mod_locations": [
+      [
+        "underbarrel",
+        1
+      ],
+      [
+        "sights",
+        1
+      ],
+      [
+        "accessories",
+        2
+      ],
+      [
+        "stabilizer",
+        1
+      ],
+      [
+        "dampening",
+        1
+      ]
+    ],
+    "longest_side": "180 cm"
+  },
+  {
+    "id": "kawaii_rita_and_rosa",
+    "type": "ITEM",
+    "symbol": "/",
+    "color": "light_gray",
+    "name": {
+      "str": "Rita & Rosa(防御姿态)[kawaii]",
+      "str_pl": "Rita & Rosa(防御姿态)[kawaii]"
+    },
+    "description": "【Alice & Maria】品牌的剑盾套装。剑《Rita》采用了该品牌研发的下一代金属，极为轻巧，配合步法甚至能应对长枪的距离。与之配对的盾《Rosa》同样采用了新材料，在不妨碍动作的惊人轻量下，实现了铁壁般的防御。",
+    "price": "100000 USD",
+    "material": [
+      "kawaii_amsteel"
+    ],
+    "flags": [
+      "DURABLE_MELEE",
+      "REACH_ATTACK",
+      "NONCONDUCTIVE",
+      "SHEATH_SWORD",
+      "UNBREAKABLE_MELEE"
+    ],
+    "weapon_category": [
+      "MEDIUM_SWORDS",
+      "ALWAYS_TWOHAND"
+    ],
+    "techniques": [
+      "WBLOCK_2"
+    ],
+    "weight": "1000 g",
+    "volume": "12 ml",
+    "melee_damage": {
+      "bash": 15,
+      "cut": 35
+    },
+    "to_hit": 1,
+    "use_action": {
+      "type": "transform",
+      "need_wielding": true,
+      "msg": "盾を収納し、攻撃に集中します",
+      "target": "kawaii_rita_and_rosa_off",
+      "menu_text": "攻撃スタンスに切り替える"
+    },
+    "longest_side": "120 cm"
+  },
+  {
+    "id": "kawaii_rita_and_rosa_off",
+    "type": "ITEM",
+    "symbol": "/",
+    "color": "light_gray",
+    "name": {
+      "str": "Rita & Rosa(攻击姿态)[kawaii]",
+      "str_pl": "Rita & Rosa(攻击姿态)[kawaii]"
+    },
+    "description": "【Alice & Maria】品牌的剑盾套装。剑《Rita》采用了该品牌研发的下一代金属，极为轻巧，配合步法甚至能应对长枪的距离。与之配对的盾《Rosa》同样采用了新材料，在不妨碍动作的惊人轻量下，实现了铁壁般的防御。",
+    "price": "100000 USD",
+    "material": [
+      "kawaii_amsteel"
+    ],
+    "flags": [
+      "DURABLE_MELEE",
+      "REACH_ATTACK",
+      "NONCONDUCTIVE",
+      "SHEATH_SWORD",
+      "UNBREAKABLE_MELEE"
+    ],
+    "weapon_category": [
+      "MEDIUM_SWORDS"
+    ],
+    "techniques": [
+      "WIDE",
+      "SWEEP"
+    ],
+    "weight": "1000 g",
+    "volume": "12 ml",
+    "melee_damage": {
+      "bash": 15,
+      "cut": 40
+    },
+    "to_hit": 3,
+    "use_action": {
+      "type": "transform",
+      "need_wielding": true,
+      "msg": "盾を構え、守りを固めます",
+      "target": "kawaii_rita_and_rosa",
+      "menu_text": "防御スタンスに切り替える"
+    },
+    "longest_side": "120 cm"
+  },
+  {
+    "id": "kawaii_crystal_td",
+    "type": "ITEM",
+    "symbol": "/",
+    "color": "light_gray",
+    "name": {
+      "str": "水晶双匕首[kawaii]",
+      "str_pl": "水晶双匕首[kawaii]"
+    },
+    "description": "晶莹剔透、光泽优美的一对双剑。A&M材料开发部开发出了新型坚固玻璃材料，却因成本原因迟迟未被产品采用，于是部门团结一致擅自制作的素材推广用产品。",
+    "price": "100000 USD",
+    "material": [
+      "kawaii_glass"
+    ],
+    "flags": [
+      "DURABLE_MELEE",
+      "NONCONDUCTIVE",
+      "UNBREAKABLE_MELEE",
+      "SHEATH_SWORD"
+    ],
+    "weapon_category": [
+      "KNIVES",
+      "SHORT_SWORDS"
+    ],
+    "techniques": [
+      "WBLOCK_2"
+    ],
+    "weight": "1200 g",
+    "volume": "8 ml",
+    "melee_damage": {
+      "stab": 38
+    },
+    "to_hit": 3,
+    "use_action": {
+      "type": "transform",
+      "need_wielding": true,
+      "msg": "ランス形態に切り替えました。",
+      "target": "kawaii_crystal_tr",
+      "menu_text": "ランス形態に切り替える"
+    },
+    "longest_side": "50 cm"
+  },
+  {
+    "id": "kawaii_crystal_tr",
+    "type": "ITEM",
+    "symbol": "/",
+    "color": "light_gray",
+    "name": {
+      "str": "水晶双刃枪[kawaii]",
+      "str_pl": "水晶双刃枪[kawaii]"
+    },
+    "description": "将水晶双匕首连接而成的双刃枪。A&M材料开发部开发出了新型坚固玻璃材料，却因成本原因迟迟未被产品采用，于是部门团结一致擅自制作的素材推广用产品。",
+    "price": "100000 USD",
+    "material": [
+      "kawaii_glass"
+    ],
+    "flags": [
+      "DURABLE_MELEE",
+      "REACH_ATTACK",
+      "NONCONDUCTIVE",
+      "UNBREAKABLE_MELEE",
+      "SPEAR",
+      "SHEATH_SPEAR"
+    ],
+    "weapon_category": [
+      "POLEARMS"
+    ],
+    "techniques": [
+      "WBLOCK_1",
+      "IMPALE"
+    ],
+    "weight": "1200 g",
+    "volume": "14 ml",
+    "melee_damage": {
+      "bash": 15,
+      "stab": 40
+    },
+    "to_hit": 3,
+    "use_action": {
+      "type": "transform",
+      "need_wielding": true,
+      "msg": "ツインダガー形態に切り替えました。",
+      "target": "kawaii_crystal_td",
+      "menu_text": "ツインダガー形態に切り替える"
+    },
+    "longest_side": "160 cm"
+  },
+  {
+    "id": "kawaii_crystal_tr_prot",
+    "type": "ITEM",
+    "symbol": "/",
+    "color": "light_gray",
+    "name": {
+      "str": "水晶双刃枪(试制品)[kawaii]",
+      "str_pl": "水晶双刃枪(试制品)[kawaii]"
+    },
+    "description": "晶莹剔透、光泽优美的玻璃制双刃枪。为防万一再说一次，是玻璃制的。",
+    "price": "100 USD",
+    "material": [
+      "glass"
+    ],
+    "flags": [
+      "REACH_ATTACK",
+      "NONCONDUCTIVE",
+      "SPEAR",
+      "SHEATH_SPEAR"
+    ],
+    "weapon_category": [
+      "POLEARMS"
+    ],
+    "techniques": [
+      "WBLOCK_1",
+      "IMPALE"
+    ],
+    "weight": "1200 g",
+    "volume": "14 ml",
+    "melee_damage": {
+      "bash": 15,
+      "stab": 100
+    },
+    "to_hit": 3,
+    "longest_side": "160 cm"
+  },
+  {
+    "id": "kawaii_customspear_v1",
+    "type": "ITEM",
+    "symbol": "/",
+    "color": "light_gray",
+    "name": {
+      "str": "定制矛(Ver.1)[kawaii]",
+      "str_pl": "定制矛(Ver.1)[kawaii]"
+    },
+    "description": "用凑合的材料做成的、锈迹斑斑的矛。即便如此，只要能跟「它们」拉开距离，就很可靠了。",
+    "price": "2000 USD",
+    "material": [
+      "steel"
+    ],
+    "flags": [
+      "SPEAR",
+      "REACH_ATTACK",
+      "SHEATH_SPEAR"
+    ],
+    "weapon_category": [
+      "POLEARMS"
+    ],
+    "weight": "1000 g",
+    "volume": "6 ml",
+    "melee_damage": {
+      "bash": 4,
+      "stab": 10
+    },
+    "longest_side": "150 cm"
+  },
+  {
+    "id": "kawaii_customspear_v2",
+    "type": "ITEM",
+    "symbol": "/",
+    "color": "light_gray",
+    "name": {
+      "str": "定制矛(Ver.2)[kawaii]",
+      "str_pl": "定制矛(Ver.2)[kawaii]"
+    },
+    "description": "定制矛(Ver.1)的改良版。用玻璃碎片仔细除锈并精心研磨，通过调整重心，使其重生为非常称手的实用矛具。此外，护手部加装了握把，不易脱手。",
+    "price": "5000 USD",
+    "material": [
+      "steel"
+    ],
+    "flags": [
+      "DURABLE_MELEE",
+      "SPEAR",
+      "REACH_ATTACK",
+      "NONCONDUCTIVE",
+      "SHEATH_SPEAR"
+    ],
+    "weapon_category": [
+      "POLEARMS"
+    ],
+    "techniques": [
+      "WBLOCK_1"
+    ],
+    "weight": "1100 g",
+    "volume": "6 ml",
+    "melee_damage": {
+      "bash": 10,
+      "stab": 20
+    },
+    "to_hit": 1,
+    "longest_side": "160 cm"
+  },
+  {
+    "id": "kawaii_customspear_v3",
+    "type": "ITEM",
+    "symbol": "/",
+    "color": "light_gray",
+    "name": {
+      "str": "定制矛(Ver.3)[kawaii]",
+      "str_pl": "定制矛(Ver.3)[kawaii]"
+    },
+    "description": "定制矛(Ver.2)的改良版。将尖端形状改得更为锐利且更长，提升了威力与射程。握持处的护手部分增加了倒钩，实现了近距离下的细腻应对。作为对这位老搭档功绩的敬意之证，系上了蓝色蝴蝶结。",
+    "price": "10000 USD",
+    "material": [
+      "steel"
+    ],
+    "flags": [
+      "DURABLE_MELEE",
+      "SPEAR",
+      "REACH_ATTACK",
+      "NONCONDUCTIVE",
+      "SHEATH_SPEAR",
+      "REACH3"
+    ],
+    "weapon_category": [
+      "POLEARMS"
+    ],
+    "techniques": [
+      "WBLOCK_2",
+      "IMPALE"
+    ],
+    "weight": "1400 g",
+    "volume": "8 ml",
+    "melee_damage": {
+      "bash": 15,
+      "stab": 35
+    },
+    "to_hit": 2,
+    "longest_side": "180 cm"
+  },
+  {
+    "id": "kawaii_death_scythe",
+    "type": "ITEM",
+    "symbol": "/",
+    "color": "light_gray",
+    "name": {
+      "str": "死神镰刀[kawaii]",
+      "str_pl": "死神镰刀[kawaii]"
+    },
+    "description": "传闻是死神曾使用过的巨大镰刀Death。",
+    "price": "100000 USD",
+    "material": [
+      "kawaii_amsteel"
+    ],
+    "flags": [
+      "DURABLE_MELEE",
+      "REACH_ATTACK",
+      "REACH3",
+      "NONCONDUCTIVE",
+      "UNBREAKABLE_MELEE",
+      "SHEATH_SPEAR"
+    ],
+    "weapon_category": [
+      "HOOKING_WEAPONRY",
+      "POLEARMS"
+    ],
+    "techniques": [
+      "WIDE",
+      "SWEEP"
+    ],
+    "weight": "2000 g",
+    "volume": "16 ml",
+    "melee_damage": {
+      "bash": 3,
+      "cut": 45
+    },
+    "to_hit": -1,
+    "longest_side": "180 cm"
+  },
+  {
+    "id": "kawaii_knife_steak_twin",
+    "type": "ITEM",
+    "subtypes": [
+      "TOOL"
+    ],
+    "name": {
+      "str": "双牛排刀[kawaii]",
+      "str_pl": "双牛排刀[kawaii]"
+    },
+    "description": "本该拿叉子的手也拿起了刀。这才是正确的战斗餐桌礼仪。",
+    "weight": "224 g",
+    "volume": "200 ml",
+    "price": "500 USD",
+    "melee_damage": {
+      "bash": 4,
+      "stab": 14
+    },
+    "material": "steel",
+    "symbol": ";",
+    "color": "light_gray",
+    "qualities": [
+      [
+        "CUT",
+        2
+      ],
+      [
+        "CUT_FINE",
+        1
+      ],
+      [
+        "BUTCHER",
+        20
+      ]
+    ],
+    "weapon_category": [
+      "KNIVES"
+    ],
+    "flags": [
+      "SHEATH_KNIFE",
+      "ALWAYS_TWOHAND"
+    ],
+    "longest_side": "25 cm"
+  },
+  {
+    "id": "kawaii_sword_steel",
+    "type": "ITEM",
+    "symbol": "!",
+    "color": "light_gray",
+    "name": {
+      "str": "自制剑[kawaii]",
+      "str_pl": "自制剑[kawaii]"
+    },
+    "description": "仔细考量了自己最易上手的尺寸、重量和重心而制作的自制剑。虽无技术与设备，但倾注时间精心打制而成。",
+    "material": "steel",
+    "volume": "8 ml",
+    "weight": "1100 g",
+    "melee_damage": {
+      "bash": 10,
+      "cut": 20
+    },
+    "flags": [
+      "SHEATH_SWORD"
+    ],
+    "weapon_category": [
+      "MEDIUM_SWORDS",
+      "FENCING_WEAPONRY",
+      "JAPANESE_SWORDS"
+    ],
+    "techniques": [
+      "WBLOCK_1"
+    ],
+    "longest_side": "60 cm"
+  },
+  {
+    "id": "kawaii_crowbar_lance",
+    "type": "ITEM",
+    "subtypes": [
+      "TOOL"
+    ],
+    "name": {
+      "str": "撬棍矛[kawaii]",
+      "str_pl": "撬棍矛[kawaii]"
+    },
+    "description": "为能兼作撬棍而造的矛，或者说为能兼作矛而造的撬棍。虽使用了A&M公司的次世代材料，但因为是其他公司制品，设计朴素实用。",
+    "weight": "1500 g",
+    "volume": "6 ml",
+    "price": "1200 USD",
+    "melee_damage": {
+      "bash": 15,
+      "stab": 16
+    },
+    "material": [
+      "kawaii_amsteel"
+    ],
+    "symbol": ";",
+    "color": "dark_gray",
+    "qualities": [
+      [
+        "PRY",
+        4
+      ],
+      [
+        "HAMMER",
+        2
+      ],
+      [
+        "DIG",
+        1
+      ]
+    ],
+    "use_action": "CROWBAR",
+    "techniques": [
+      "WBLOCK_1"
+    ],
+    "flags": [
+      "DURABLE_MELEE",
+      "SPEAR",
+      "REACH_ATTACK",
+      "NONCONDUCTIVE",
+      "SHEATH_SPEAR",
+      "UNBREAKABLE_MELEE"
+    ],
+    "longest_side": "90 cm"
+  },
+  {
+    "id": "kawaii_muso_spearstaff",
+    "type": "ITEM",
+    "subtypes": [
+      "TOOL"
+    ],
+    "name": {
+      "str": "管理者之杖[kawaii]",
+      "str_pl": "管理者之杖[kawaii]"
+    },
+    "description": "枪杖一体、超越世界之理的长柄法杖。",
+    "weight": "1000 g",
+    "to_hit": 99,
+    "volume": "8 ml",
+    "price": "0 USD",
+    "melee_damage": {
+      "bash": 9999,
+      "cut": 9999
+    },
+    "material": [
+      "kawaii_amsteel"
+    ],
+    "symbol": ";",
+    "color": "dark_gray",
+    "techniques": [
+      "WBLOCK_2"
+    ],
+    "flags": [
+      "DURABLE_MELEE",
+      "REACH_ATTACK",
+      "REACH3",
+      "NONCONDUCTIVE",
+      "UNBREAKABLE_MELEE"
+    ],
+    "longest_side": "180 cm"
+  }
+]

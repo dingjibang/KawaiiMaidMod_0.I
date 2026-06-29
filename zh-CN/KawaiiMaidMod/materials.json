@@ -1,0 +1,77 @@
+[
+  {
+    "type": "material",
+    "id": "kawaii_glass",
+    "name": "A&M强化玻璃",
+    "copy-from": "glass",
+    "density": 30,
+    "chip_resist": 5,
+    "resist": {
+      "bash": 3,
+      "cut": 15,
+      "acid": 10,
+      "heat": 10,
+      "bullet": 15,
+      "electric": 10
+    },
+    "repaired_with": "glass_shard",
+    "dmg_adj": [
+      "marked",
+      "dented",
+      "smashed",
+      "shattered"
+    ],
+    "bash_dmg_verb": "dented",
+    "cut_dmg_verb": "scratched"
+  },
+  {
+    "type": "material",
+    "id": "kawaii_amsteel",
+    "name": "A&M钢材",
+    "copy-from": "iron",
+    "density": 45,
+    "chip_resist": 30,
+    "resist": {
+      "bash": 15,
+      "cut": 15,
+      "acid": 7,
+      "heat": 5,
+      "bullet": 15,
+      "electric": 0
+    },
+    "repaired_with": "scrap",
+    "dmg_adj": [
+      "marked",
+      "dented",
+      "smashed",
+      "shattered"
+    ],
+    "bash_dmg_verb": "dented",
+    "cut_dmg_verb": "scratched"
+  },
+  {
+    "type": "material",
+    "id": "kawaii_amplastic",
+    "name": "A&M塑料",
+    "copy-from": "plastic",
+    "density": 12,
+    "chip_resist": 10,
+    "resist": {
+      "bash": 3,
+      "cut": 3,
+      "acid": 10,
+      "heat": 3,
+      "bullet": 3,
+      "electric": 3
+    },
+    "repaired_with": "plastic_chunk",
+    "dmg_adj": [
+      "scratched",
+      "cut",
+      "cracked",
+      "shattered"
+    ],
+    "bash_dmg_verb": "dented",
+    "cut_dmg_verb": "gouged"
+  }
+]

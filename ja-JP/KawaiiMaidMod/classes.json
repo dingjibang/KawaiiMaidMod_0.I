@@ -1,0 +1,160 @@
+[
+  {
+    "type": "profession",
+    "id": "kawaii_maid",
+    "name": "メイド(kawaii)",
+    "description": "大きなお屋敷で働いていましたが、大変動の日の後、雇い主一家は自分だけを除け者にして、どことも知れぬ場所へ長期旅行に出かけてしまいました。ただ、神は彼女を見捨ててはいなかった様です。眼前に広がるのは汚れた家屋、散らかった街。仕事を始めましょう。",
+    "points": 1,
+    "skills": [
+      {
+        "level": 3,
+        "name": "tailor"
+      },
+      {
+        "level": 3,
+        "name": "cooking"
+      },
+      {
+        "level": 3,
+        "name": "driving"
+      }
+    ],
+    "proficiencies": [
+      "prof_food_prep",
+      "prof_closures",
+      "prof_knife_skills",
+      "prof_knives_familiar"
+    ],
+    "items": {
+      "both": {
+        "entries": [
+          {
+            "item": "pocketwatch"
+          },
+          {
+            "item": "knife_steak"
+          },
+          {
+            "group": "charged_smart_phone"
+          }
+        ]
+      },
+      "male": {
+        "entries": [
+          {
+            "item": "briefs"
+          },
+          {
+            "item": "socks"
+          },
+          {
+            "item": "dress_shoes"
+          },
+          {
+            "item": "tux"
+          },
+          {
+            "item": "glasses_monocle"
+          },
+          {
+            "item": "collarpin"
+          }
+        ]
+      },
+      "female": {
+        "entries": [
+          {
+            "item": "panties"
+          },
+          {
+            "item": "bra"
+          },
+          {
+            "item": "stockings"
+          },
+          {
+            "item": "garter_belt"
+          },
+          {
+            "item": "dress_shoes"
+          },
+          {
+            "item": "maid_dress"
+          },
+          {
+            "item": "maid_hat"
+          },
+          {
+            "item": "corset_waist"
+          },
+          {
+            "item": "fc_hairpin"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_priest",
+    "name": "シスター(kawaii)",
+    "description": "地下深くの教会施設で数ヶ月ほど主に祈りを捧げていると気づいたら世界は一変していました。しかし悲観する事はありません、主を失う事は無いのですから。…さて、まずは祈りましょうか。",
+    "points": 0,
+    "skills": [
+      {
+        "level": 3,
+        "name": "speech"
+      }
+    ],
+    "items": {
+      "both": [
+        "kawaii_sister_veil",
+        "socks",
+        "dress_shoes",
+        "kawaii_sister_dress",
+        "holy_symbol"
+      ],
+      "male": [
+        "briefs"
+      ],
+      "female": [
+        "kawaii_maid_panties",
+        "kawaii_maid_bra"
+      ]
+    }
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_student",
+    "name": "学生(kawaii)",
+    "description": "大変動以前、学校が毎日休みになればいいと思っていましたが、叶ってしまった様です。",
+    "points": 0,
+    "skills": [
+      {
+        "level": 3,
+        "name": "speech"
+      }
+    ],
+    "items": {
+      "both": [
+        "kawaii_maid_megane_02",
+        "kawaii_socks_white",
+        "kawaii_sailor_fuku",
+        "kawaii_loafer",
+        "ZSG",
+        "backpack",
+        "textbook_speech",
+        "story_book",
+        "howto_computer",
+        "novel_coa"
+      ],
+      "male": [
+        "boxer_shorts"
+      ],
+      "female": [
+        "kawaii_maid_simapan_pink",
+        "kawaii_maid_simabura_pink"
+      ]
+    }
+  }
+]

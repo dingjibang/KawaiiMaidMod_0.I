@@ -1,0 +1,191 @@
+[
+  {
+    "type": "profession",
+    "id": "kawaii_catmaid",
+    "copy-from": "kawaii_maid",
+    "name": "猫女仆",
+    "points": 2,
+    "traits": [
+      "FELINE_EARS",
+      "TAIL_LONG"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_wolfmaid",
+    "copy-from": "kawaii_maid",
+    "name": "狼女仆",
+    "points": 5,
+    "traits": [
+      "LUPINE_EARS",
+      "TAIL_FLUFFY"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_bunnymaid",
+    "copy-from": "kawaii_maid",
+    "name": "兔女仆",
+    "points": 2,
+    "traits": [
+      "RABBIT_EARS",
+      "TAIL_RABBIT"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_catmaid_lab",
+    "copy-from": "kawaii_catmaid",
+    "description": "曾是在大宅工作的普通女仆，为了成为猫女仆而自愿成为研究所的受试者。顺利获得了新的身体，该回去了。当然，前提是还有能回去的地方。",
+    "points": 1,
+    "flags": [
+      "SCEN_ONLY"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_wolfmaid_lab",
+    "copy-from": "kawaii_wolfmaid",
+    "description": "曾是在大宅工作的普通女仆，为了成为狼女仆而自愿成为研究所的受试者。顺利获得了新的身体，该回去了。当然，前提是还有能回去的地方。",
+    "points": 3,
+    "flags": [
+      "SCEN_ONLY"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_bunnymaid_lab",
+    "copy-from": "kawaii_bunnymaid",
+    "description": "曾是在大宅工作的普通女仆，为了成为兔女仆而自愿成为研究所的受试者。顺利获得了新的身体，该回去了。当然，前提是还有能回去的地方。",
+    "points": 1,
+    "flags": [
+      "SCEN_ONLY"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_catmaid2",
+    "copy-from": "kawaii_catmaid_lab",
+    "name": "猫女仆？",
+    "description": "曾是在大宅工作的普通女仆，为了成为猫女仆而自愿成为研究所的受试者。……总觉得和想象的有些不一样。",
+    "points": 0,
+    "traits": [
+      "THRESH_FELINE",
+      "FELINE_EARS",
+      "TAIL_LONG",
+      "FEL_EYE",
+      "FEL_NV",
+      "FANGS",
+      "PAWS",
+      "CLAWS_RETRACT",
+      "PADDED_FEET",
+      "FELINE_FUR",
+      "CARNIVORE",
+      "SMELLY",
+      "ANIMALDISCORD",
+      "SLEEPY2",
+      "FELINE_LEAP"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_wolfmaid2",
+    "copy-from": "kawaii_wolfmaid_lab",
+    "name": "狼女仆？",
+    "description": "曾是在大宅工作的普通女仆，为了成为狼女仆而自愿成为研究所的受试者。……总觉得和想象的有些不一样。",
+    "points": 0,
+    "traits": [
+      "THRESH_LUPINE",
+      "LUPINE_EARS",
+      "TAIL_FLUFFY",
+      "MUZZLE",
+      "FANGS",
+      "PAWS",
+      "PADDED_FEET",
+      "LUPINE_FUR",
+      "CARNIVORE",
+      "SMELLY",
+      "ANIMALDISCORD",
+      "NIGHTVISION2",
+      "HEAVYSLEEPER"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_bunnymaid2",
+    "copy-from": "kawaii_bunnymaid_lab",
+    "name": "兔女仆？",
+    "description": "曾是在大宅工作的普通女仆，为了成为兔女仆而自愿成为研究所的受试者。……总觉得和想象的有些不一样。",
+    "points": 0,
+    "traits": [
+      "THRESH_RABBIT",
+      "RABBIT_EARS",
+      "TAIL_RABBIT",
+      "RABBIT_FEET",
+      "RABBIT_NOSE",
+      "PAWS_LITTLE",
+      "RABBIT_FUR",
+      "PADDED_FEET",
+      "STRONG_LEGS",
+      "LEAPING_LEGS",
+      "GOODHEARING",
+      "GOODCARDIO2",
+      "LIGHT_BONES",
+      "SMALL",
+      "FLIMSY",
+      "ANIMALDISCORD2",
+      "MET_RAT"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_bionic_maid",
+    "copy-from": "kawaii_maid",
+    "name": "改造人女仆",
+    "description": "曾是在大宅工作的普通女仆，为了成为改造人女仆而自愿成为研究所的受试者。",
+    "points": 6,
+    "CBMs": [
+      "bio_tools",
+      "bio_sunglasses",
+      "bio_ups",
+      "bio_purifier",
+      "bio_carbon",
+      "bio_climate",
+      "bio_metabolics",
+      "bio_power_storage"
+    ]
+  },
+  {
+    "type": "profession_item_substitutions",
+    "item": "kawaii_gloves_light",
+    "sub": [
+      {
+        "present": [
+          "PAWS"
+        ],
+        "new": [
+          "kawaii_gloves_xl_light"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "c_maid",
+    "name": "永远的女仆",
+    "description": "冲动购买了网上出售的有些可疑的角色扮演女仆套装，刚把到货的东西全部穿上，大灾变就发生了。现在可不是玩角色扮演的时候啊。赶紧脱掉吧。",
+    "points": 2,
+    "items": {
+      "both": [
+        "pocketwatch",
+        "kawaii_maid_panties",
+        "kawaii_maid_bra",
+        "kawaii_maid_niso_thin",
+        "kawaii_maid_dress_c",
+        "kawaii_maid_hat_c",
+        "kawaii_gloves_light",
+        "kawaii_boots"
+      ]
+    }
+  }
+]

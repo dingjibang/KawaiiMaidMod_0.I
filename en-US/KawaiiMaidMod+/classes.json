@@ -1,0 +1,191 @@
+[
+  {
+    "type": "profession",
+    "id": "kawaii_catmaid",
+    "copy-from": "kawaii_maid",
+    "name": "Cat Maid",
+    "points": 2,
+    "traits": [
+      "FELINE_EARS",
+      "TAIL_LONG"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_wolfmaid",
+    "copy-from": "kawaii_maid",
+    "name": "Wolf Maid",
+    "points": 5,
+    "traits": [
+      "LUPINE_EARS",
+      "TAIL_FLUFFY"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_bunnymaid",
+    "copy-from": "kawaii_maid",
+    "name": "Bunny Maid",
+    "points": 2,
+    "traits": [
+      "RABBIT_EARS",
+      "TAIL_RABBIT"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_catmaid_lab",
+    "copy-from": "kawaii_catmaid",
+    "description": "She was an ordinary maid working at a mansion, but volunteered as a test subject at a laboratory to become a cat maid. She has safely obtained a new body, so it's about time to head home. That is, if there's still a home to return to.",
+    "points": 1,
+    "flags": [
+      "SCEN_ONLY"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_wolfmaid_lab",
+    "copy-from": "kawaii_wolfmaid",
+    "description": "She was an ordinary maid working at a mansion, but volunteered as a test subject at a laboratory to become a wolf maid. She has safely obtained a new body, so it's about time to head home. That is, if there's still a home to return to.",
+    "points": 3,
+    "flags": [
+      "SCEN_ONLY"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_bunnymaid_lab",
+    "copy-from": "kawaii_bunnymaid",
+    "description": "She was an ordinary maid working at a mansion, but volunteered as a test subject at a laboratory to become a bunny maid. She has safely obtained a new body, so it's about time to head home. That is, if there's still a home to return to.",
+    "points": 1,
+    "flags": [
+      "SCEN_ONLY"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_catmaid2",
+    "copy-from": "kawaii_catmaid_lab",
+    "name": "Cat Maid?",
+    "description": "She was an ordinary maid working at a mansion, but volunteered as a test subject at a laboratory to become a cat maid. ...Somehow, it feels a bit different from what she imagined.",
+    "points": 0,
+    "traits": [
+      "THRESH_FELINE",
+      "FELINE_EARS",
+      "TAIL_LONG",
+      "FEL_EYE",
+      "FEL_NV",
+      "FANGS",
+      "PAWS",
+      "CLAWS_RETRACT",
+      "PADDED_FEET",
+      "FELINE_FUR",
+      "CARNIVORE",
+      "SMELLY",
+      "ANIMALDISCORD",
+      "SLEEPY2",
+      "FELINE_LEAP"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_wolfmaid2",
+    "copy-from": "kawaii_wolfmaid_lab",
+    "name": "Wolf Maid?",
+    "description": "She was an ordinary maid working at a mansion, but volunteered as a test subject at a laboratory to become a wolf maid. ...Somehow, it feels a bit different from what she imagined.",
+    "points": 0,
+    "traits": [
+      "THRESH_LUPINE",
+      "LUPINE_EARS",
+      "TAIL_FLUFFY",
+      "MUZZLE",
+      "FANGS",
+      "PAWS",
+      "PADDED_FEET",
+      "LUPINE_FUR",
+      "CARNIVORE",
+      "SMELLY",
+      "ANIMALDISCORD",
+      "NIGHTVISION2",
+      "HEAVYSLEEPER"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_bunnymaid2",
+    "copy-from": "kawaii_bunnymaid_lab",
+    "name": "Bunny Maid?",
+    "description": "She was an ordinary maid working at a mansion, but volunteered as a test subject at a laboratory to become a bunny maid. ...Somehow, it feels a bit different from what she imagined.",
+    "points": 0,
+    "traits": [
+      "THRESH_RABBIT",
+      "RABBIT_EARS",
+      "TAIL_RABBIT",
+      "RABBIT_FEET",
+      "RABBIT_NOSE",
+      "PAWS_LITTLE",
+      "RABBIT_FUR",
+      "PADDED_FEET",
+      "STRONG_LEGS",
+      "LEAPING_LEGS",
+      "GOODHEARING",
+      "GOODCARDIO2",
+      "LIGHT_BONES",
+      "SMALL",
+      "FLIMSY",
+      "ANIMALDISCORD2",
+      "MET_RAT"
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "kawaii_bionic_maid",
+    "copy-from": "kawaii_maid",
+    "name": "Cyborg Maid",
+    "description": "She was an ordinary maid working at a mansion, but volunteered as a test subject at a laboratory to become a cyborg maid.",
+    "points": 6,
+    "CBMs": [
+      "bio_tools",
+      "bio_sunglasses",
+      "bio_ups",
+      "bio_purifier",
+      "bio_carbon",
+      "bio_climate",
+      "bio_metabolics",
+      "bio_power_storage"
+    ]
+  },
+  {
+    "type": "profession_item_substitutions",
+    "item": "kawaii_gloves_light",
+    "sub": [
+      {
+        "present": [
+          "PAWS"
+        ],
+        "new": [
+          "kawaii_gloves_xl_light"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "profession",
+    "id": "c_maid",
+    "name": "Eternal Maid",
+    "description": "She impulse-bought a slightly suspicious cosplay maid set being sold online, and the moment she put on everything that arrived, the Cataclysm struck. This is no time for cosplay. Let's take it off quickly.",
+    "points": 2,
+    "items": {
+      "both": [
+        "pocketwatch",
+        "kawaii_maid_panties",
+        "kawaii_maid_bra",
+        "kawaii_maid_niso_thin",
+        "kawaii_maid_dress_c",
+        "kawaii_maid_hat_c",
+        "kawaii_gloves_light",
+        "kawaii_boots"
+      ]
+    }
+  }
+]
